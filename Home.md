@@ -3,7 +3,7 @@ RingCentral Web Widget is an out-of-the-box embeddable web application built usi
 ## Table of Contents
 
 * Get Started
-* Use your own app key and app secret
+* Use your own app client id and client secret
 * Customize Redirect Uri
 * Customize UI styles
 * Work with the Web Widget event
