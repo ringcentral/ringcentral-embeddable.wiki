@@ -1,0 +1,26 @@
+1. Right click at the web page, and select Inspect to open Chrome developer tool.
+2. Undock the developer tool into separate window
+
+<img width="668" alt="PastedGraphic-1" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/597360b2-1b2f-41de-9dc3-1faea2da0770">
+
+3. Click settings, and select show timestamp in console
+
+<img width="652" alt="PastedGraphic-3" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/6a21ba8b-b3bf-4100-a416-08f6151323c3">
+
+4. Go to Console panel, click settings and select preserve log
+
+<img width="664" alt="PastedGraphic-2" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/f47fb8d0-62f8-4901-81c8-15a5a5e8b8de">
+
+5. Go to network, also select preserve log
+
+<img width="440" alt="PastedGraphic-4" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/69e672a7-edf3-4b42-8b4a-a33f2f57b7bc">
+
+6. Keep the developer tool opened, and use the integration as you do previously.
+7. Once the issue is reproduced, go back to developer tool
+8. Go to Console panel, right click at logs and select “Save as” to save log file
+
+<img width="507" alt="PastedGraphic-5" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/ae995d1c-74a2-40cb-82cf-14283401c887">
+
+9. Go to network, right click at network request, and select Save all as HAR with content to save HAR file:
+
+<img width="645" alt="PastedGraphic-6" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/9faffcf6-853c-48d1-a557-b8abf434c342">
