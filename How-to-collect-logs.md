@@ -1,4 +1,4 @@
-1. Right click at the web page, and select Inspect to open Chrome developer tool.
+1. Right click at the web page, and select Inspect to open Chrome developer tool. 
 2. Click more icon in developer tool, undock the developer tool into separate window
 
 <img width="668" alt="PastedGraphic-1" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/597360b2-1b2f-41de-9dc3-1faea2da0770">
@@ -16,7 +16,7 @@
 <img width="440" alt="PastedGraphic-4" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/69e672a7-edf3-4b42-8b4a-a33f2f57b7bc">
 
 6. Keep the developer tool opened, and use the integration as you do previously. You can put it in background, so it will not effect your work. 
-7. Refresh the page with the widget. Use it as normal in the widget, and see if the issue can be reproduced.
+7. Refresh the page with the widget. Use it as normal in the widget, and see if the issue can be reproduced.  If you are collecting logs for **multiple tabs**, do 1-7 for every tab with the widget integration, then you will have multiple chrome developer tool window opened.
 8. If the issue is not reproduced, keep use it until you find the issue is reproduced.
 9. Once the issue is reproduced, go back to Chrome developer tool
 10. Go to Console panel, right click at logs and select “Save as” to save log file
@@ -27,4 +27,4 @@
 
 <img width="645" alt="PastedGraphic-6" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/9faffcf6-853c-48d1-a557-b8abf434c342">
 
-12. Share logs and HAR file to us.
+12. Share logs and HAR file to us. If you are collecting logs for **multiple tabs**, do 10-12 for every Chrome developer tool windows.
