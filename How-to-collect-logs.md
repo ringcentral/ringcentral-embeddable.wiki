@@ -1,4 +1,4 @@
-1. Right click at the web page, and select Inspect to open Chrome developer tool. 
+1. Right click at the widget, and select Inspect to open Chrome developer tool. 
 2. Click more icon in developer tool, undock the developer tool into separate window
 
 <img width="668" alt="PastedGraphic-1" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/597360b2-1b2f-41de-9dc3-1faea2da0770">
