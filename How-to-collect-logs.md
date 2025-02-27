@@ -23,8 +23,16 @@
 
 <img width="507" alt="PastedGraphic-5" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/ae995d1c-74a2-40cb-82cf-14283401c887">
 
-11. Go to network, right click at network request, and select Save all as HAR with content to save HAR file:
+11. Go to network, save HAR file:
+For old Chrome, right click at any network request's name, and select Save all as HAR with content to save HAR file:
 
 <img width="645" alt="PastedGraphic-6" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/9faffcf6-853c-48d1-a557-b8abf434c342">
+
+For new Chrome, right click at any network request's name, and select Copy -> Copy all as HAR
+
+<img width="529" alt="image" src="https://github.com/user-attachments/assets/82116254-c90f-4043-a4f2-4b3a2b11353f" />
+
+Then create a new text file to paste the content and save the file.
+
 
 12. Share logs and HAR file to us. If you are collecting logs for **multiple tabs**, do 10-12 for every Chrome developer tool windows.
