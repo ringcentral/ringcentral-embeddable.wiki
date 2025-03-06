@@ -24,6 +24,7 @@
 <img width="507" alt="PastedGraphic-5" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/ae995d1c-74a2-40cb-82cf-14283401c887">
 
 11. Go to network, save HAR file:
+
 For old Chrome, right click at any network request's name, and select Save all as HAR with content to save HAR file:
 
 <img width="645" alt="PastedGraphic-6" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/9faffcf6-853c-48d1-a557-b8abf434c342">
