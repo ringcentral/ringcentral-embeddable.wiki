@@ -25,11 +25,14 @@
 
 11. Go to network, save HAR file:
 
-For old Chrome, right click at any network request's name, and select Save all as HAR with content to save HAR file:
+A. For old Chrome, right click at any network request's name, and select Save all as HAR with content to save HAR file:
 
 <img width="645" alt="PastedGraphic-6" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/9faffcf6-853c-48d1-a557-b8abf434c342">
 
-For new Chrome, right click at any network request's name, and select Copy -> Copy all as HAR
+B. For new Chrome, you can download HAR file by click Export HAR file button:
+<img width="710" alt="image" src="https://github.com/user-attachments/assets/d96f353d-e9fd-48c1-b5be-90fe0a7783b2" />
+
+C. For some version Chrome without export button, right click at any network request's name, and select Copy -> Copy all as HAR
 
 <img width="529" alt="image" src="https://github.com/user-attachments/assets/82116254-c90f-4043-a4f2-4b3a2b11353f" />
 
