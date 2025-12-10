@@ -3,6 +3,13 @@
 
 <img width="668" alt="PastedGraphic-1" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/597360b2-1b2f-41de-9dc3-1faea2da0770">
 
+
+> For Embeddable 3.x build, the web phone is running in independent shared worker. So also need to open shared worker's developer tool:
+   Go to `chrome://inspect/#workers` page, Inspect on share worker with name "ringcentral-webphone-shared-sip-client" to open another developer tool.
+
+<img width="437" height="355" alt="image" src="https://github.com/user-attachments/assets/531a95ae-b952-4ec7-82fb-185a5b1d27c6" />
+
+
 3. Click settings, and select show timestamp in console
 
 <img width="652" alt="PastedGraphic-3" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/6a21ba8b-b3bf-4100-a416-08f6151323c3">
@@ -16,6 +23,7 @@
 <img width="440" alt="PastedGraphic-4" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/69e672a7-edf3-4b42-8b4a-a33f2f57b7bc">
 
 6. Keep the developer tool opened, and use the integration as you do previously. You can put it in background, so it will not effect your work. 
+  
 7. Refresh the page with the widget. Use it as normal in the widget, and see if the issue can be reproduced.  If you are collecting logs for **multiple tabs**, do 1-7 for every tab with the widget integration, then you will have multiple chrome developer tool window opened.
 8. If the issue is not reproduced, keep use it until you find the issue is reproduced.
 9. Once the issue is reproduced, go back to Chrome developer tool
