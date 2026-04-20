@@ -2,7 +2,7 @@ The Embeddable widget use Browser WebRTC API for voice transmission. To track vo
 
 To collect:
 
-1. Open `chrome://webrtc-internals/` page in Browser
+1. Open `chrome://webrtc-internals/` page in Browser (Or `edge://webrtc-internals/` for Edge).
 <img width="829" alt="image" src="https://github.com/user-attachments/assets/b3eba35a-cbca-4eb1-8ccc-608307b2ad15" />
 
 2. Toggle "Enable diagnostic audio recordings"
