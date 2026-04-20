@@ -1,11 +1,17 @@
-1. Right click at the widget/app, and select Inspect to open Chrome developer tool. 
+1. Right click at the widget/app, and select Inspect to open Chrome/Edge developer tool. 
 2. Click more icon in developer tool, undock the developer tool into separate window
+
+* For Chrome:
 
 <img width="668" alt="PastedGraphic-1" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/597360b2-1b2f-41de-9dc3-1faea2da0770">
 
+* From Edge:
 
-> For Embeddable 3.x build, the web phone is running in independent shared worker. So also need to open shared worker's developer tool:
-   Go to `chrome://inspect/#workers` page, Inspect on share worker with name "ringcentral-webphone-shared-sip-client" to open another developer tool.
+<img width="630" height="217" alt="image" src="https://github.com/user-attachments/assets/78cc4f13-ca75-41ca-9736-32e962ca4431" />
+
+**For Embeddable 3.x build**
+> the web phone is running in independent shared worker. So also need to open shared worker's developer tool:
+   In browser address bar input `chrome://inspect/#workers` URI (for Edge, input `edge://inspect/#workers`) to to worker developer page, Inspect on share worker with name "ringcentral-webphone-shared-sip-client" to open another developer tool. (The worker is only showed after RingCentral web phone connected.
 
 <img width="437" height="355" alt="image" src="https://github.com/user-attachments/assets/531a95ae-b952-4ec7-82fb-185a5b1d27c6" />
 
@@ -31,20 +37,16 @@
 
 <img width="507" alt="PastedGraphic-5" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/ae995d1c-74a2-40cb-82cf-14283401c887">
 
-11. Go to network, save HAR file:
+11. Go to network panel of developer tool, save HAR file:
 
-A. For old Chrome, right click at any network request's name, and select Save all as HAR with content to save HAR file:
+Download HAR file by clicking Export HAR file button.
 
-<img width="645" alt="PastedGraphic-6" src="https://github.com/ringcentral/ringcentral-embeddable/assets/7036536/9faffcf6-853c-48d1-a557-b8abf434c342">
+For Chrome:
 
-B. For new Chrome, you can download HAR file by click Export HAR file button:
 <img width="710" alt="image" src="https://github.com/user-attachments/assets/d96f353d-e9fd-48c1-b5be-90fe0a7783b2" />
 
-C. For some version Chrome without export button, right click at any network request's name, and select Copy -> Copy all as HAR
+For Edge:
 
-<img width="529" alt="image" src="https://github.com/user-attachments/assets/82116254-c90f-4043-a4f2-4b3a2b11353f" />
-
-Then create a new text file to paste the content and save the file.
-
+<img width="757" height="193" alt="image" src="https://github.com/user-attachments/assets/c7ce9af9-8b6b-47c5-b7be-9e1df345823f" />
 
 12. Share logs and HAR file to us. If you are collecting logs for **multiple tabs**, do 10-12 for every Chrome developer tool windows.
