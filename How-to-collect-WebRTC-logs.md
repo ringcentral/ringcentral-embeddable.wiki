@@ -19,12 +19,16 @@ It will prompt user to select a path to save log files. Create a new folder for 
 
 <img width="722" alt="image" src="https://github.com/user-attachments/assets/806376be-a569-4a44-9c2b-9b231fff84cf" />
 
-6. Go to the folder that you create in Step 2
+6. For new Chrome version, Click "Download the rtcstats dump" to save `rtcstats_dump` file.
+<img width="809" height="168" alt="image" src="https://github.com/user-attachments/assets/09dddae1-3edd-4e1c-a932-66a454d76970" />
+
+
+7. Go to the folder that you create in Step 2
 
 <img width="785" alt="image" src="https://github.com/user-attachments/assets/32b9cfe6-e5bf-40d6-bf8a-6961657daa90" />
 
 
-7. Upload all files in the folder and `webrtc_internals_dump` file to Google drive, and share them to RingCentral developer support
+8. Upload all files in the folder, `webrtc_internals_dump` and `rtcstats_dump` file to Google drive, and share them to RingCentral developer support
 
 
 
